@@ -132,3 +132,28 @@ Results will be announced on May 15, 2026
 Submissions are scored across four dimensions: agent design (your `code/`), the AI Judge interview, output accuracy on `support_tickets/output.csv`, and AI fluency from your chat transcript.
 
 See [`evalutation_criteria.md`](./evalutation_criteria.md) for the full rubric.
+
+# 🏆 My Solution: HackerRank Orchestrate Hackathon
+
+**Rank:** 1241 / 1349 evaluated agents by AI Judge
+**Built with:** CrewAI, Gemini 3 Flash, Python
+
+> A multi-agent terminal-based AI that triages support tickets across HackerRank, Claude, and Visa ecosystems using only the provided support corpus.
+
+## My Approach
+- **Multi-Agent Architecture**: Router agent identifies the product, then specialist agents for each domain.
+- **Safety First**: Conservative escalation for security keywords (passwords, stolen info, etc.).
+- **Grounded Responses**: Every answer includes a source citation from the `data/` corpus.
+- **Terminal-Based**: Runs via `python final_agent.py` and outputs a clean CSV.
+
+## Results
+- **29 tickets processed** | **15 replied** | **14 escalated**
+- Output matches the required 5-column CSV format exactly.
+
+## What I Learned
+- Building and orchestrating multi-agent systems with CrewAI.
+- Integrating Google's Gemini LLM (and debugging model name issues!).
+- The importance of following exact output specifications.
+
+
+[📊 View My Predictions (output.csv)](./support_tickets/output.csv)
