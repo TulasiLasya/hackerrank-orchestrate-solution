@@ -17,7 +17,7 @@ pip install -r requirements.txt
 
 ### Step 2: Set Up API Key
 
-Get your free API key from Google AI Studio
+Get your free API key from Google AI Studio.
 
 Create a `.env` file in the project root (parent folder of `code/`):
 
@@ -126,30 +126,3 @@ ls -la ../data/
 - No external API calls for ground-truth answers  
 - High-risk or sensitive tickets are always escalated  
 - All responses include source citations to prevent hallucinations  
-
----
-
-## How to Create the File
-
-Run this command to create the README:
-
-```bash
-cd ~/hackerrank-orchestrate-may26/code
-
-cat > README.md << 'EOF'
-[PASTE THE ENTIRE MARKDOWN ABOVE HERE]
-# Support Ticket Agent - HackerRank Orchestrate
-
-A terminal-based AI agent that triages support tickets across HackerRank, Claude, and Visa ecosystems using only the provided support corpus.
-
-## Requirements
-
-- Python 3.10 or higher
-- Gemini API key (free from Google AI Studio)
-
-## Installation
-
-### Step 1: Install Dependencies
-
-```bash
-pip install -r requirements.txt
